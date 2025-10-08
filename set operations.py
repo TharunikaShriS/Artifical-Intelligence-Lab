@@ -1,0 +1,10 @@
+l=[5,6,1,2,3,5,7,1,8,9]
+set=set(l)
+print(set)
+set1={1,2,5,6,3,7}
+union=set&set1
+print(union)
+intersection=set|set1
+print(intersection)
+diff=set-set1
+print(diff)
